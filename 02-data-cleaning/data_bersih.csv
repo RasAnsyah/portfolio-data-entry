@@ -1,0 +1,292 @@
+ID Transaksi,Tanggal,Nama Pelanggan,Kota,SKU,Nama Produk,Qty,Harga Satuan,Total
+INV-0001,2026-04-18,Ayu Kartika,Yogyakarta,RMT-004,Kotak Makan,8,39000,312000
+INV-0002,2026-02-09,Fitri Handayani,Bandung,ATK-002,Pulpen Gel (12 pcs),7,36000,252000
+INV-0003,2026-06-01,Andi Pratama,Surabaya,ELK-005,Webcam HD,4,235000,940000
+INV-0004,2026-05-26,Budi Santoso,Yogyakarta,ATK-005,Map Plastik (10 pcs),3,22000,66000
+INV-0005,2026-02-24,Fajar Nugroho,Surabaya,ATK-001,Kertas A4 80gsm,5,55000,275000
+INV-0006,2026-01-03,Maya Puspita,Tidak Diketahui,ATK-004,Stapler,8,27000,216000
+INV-0007,2026-03-03,Bayu Firmansyah,Tidak Diketahui,RMT-002,Lampu LED 12W,5,28000,140000
+INV-0008,2026-04-14,Lina Marlina,Bandung,RMT-002,Lampu LED 12W,7,28000,196000
+INV-0009,2026-05-21,Fajar Nugroho,Surabaya,ATK-001,Kertas A4 80gsm,4,55000,220000
+INV-0010,2026-02-19,Agus Setiawan,Jakarta,ATK-001,Kertas A4 80gsm,5,55000,275000
+INV-0011,2026-05-31,Dewi Lestari,Semarang,RMT-003,Stop Kontak 4 Lubang,4,52000,208000
+INV-0012,2026-02-15,Fajar Nugroho,Jakarta,ELK-005,Webcam HD,5,235000,1175000
+INV-0013,2026-02-02,Budi Santoso,Yogyakarta,RMT-001,Botol Minum 1L,8,48000,384000
+INV-0014,2026-04-23,Fajar Nugroho,Bandung,ATK-001,Kertas A4 80gsm,2,55000,110000
+INV-0015,2026-05-06,Rizky Hidayat,Semarang,ELK-002,Keyboard USB,5,115000,575000
+INV-0017,2026-03-18,Rina Wulandari,Semarang,RMT-004,Kotak Makan,1,39000,39000
+INV-0018,2026-01-26,Fajar Nugroho,Bandung,RMT-003,Stop Kontak 4 Lubang,3,52000,156000
+INV-0019,2026-02-14,Budi Santoso,Jakarta,ATK-004,Stapler,8,27000,216000
+INV-0020,2026-01-09,Bayu Firmansyah,Surabaya,ELK-004,Flashdisk 32GB,4,70000,280000
+INV-0021,2026-06-10,Dewi Lestari,Bandung,ATK-005,Map Plastik (10 pcs),3,22000,66000
+INV-0022,2026-02-06,Rina Wulandari,Jakarta,ELK-002,Keyboard USB,5,115000,575000
+INV-0023,2026-02-01,Fajar Nugroho,Surabaya,ATK-003,Buku Catatan A5,8,18000,144000
+INV-0024,2026-01-21,Hendra Gunawan,Jakarta,ATK-005,Map Plastik (10 pcs),1,22000,22000
+INV-0025,2026-02-28,Fajar Nugroho,Semarang,RMT-001,Botol Minum 1L,3,48000,144000
+INV-0026,2026-05-13,Nur Aisyah,Yogyakarta,RMT-001,Botol Minum 1L,8,48000,384000
+INV-0027,2026-05-01,Hendra Gunawan,Yogyakarta,ATK-001,Kertas A4 80gsm,3,55000,165000
+INV-0028,2026-04-16,Doni Saputra,Yogyakarta,RMT-002,Lampu LED 12W,8,28000,224000
+INV-0029,2026-03-22,Doni Saputra,Tidak Diketahui,ELK-005,Webcam HD,8,235000,1880000
+INV-0030,2026-01-14,Putri Amelia,Semarang,ELK-004,Flashdisk 32GB,1,70000,70000
+INV-0031,2026-03-10,Bayu Firmansyah,Bandung,ATK-004,Stapler,2,27000,54000
+INV-0032,2026-06-11,Rina Wulandari,Bandung,ATK-005,Map Plastik (10 pcs),7,22000,154000
+INV-0034,2026-03-16,Putri Amelia,Surabaya,ATK-004,Stapler,8,27000,216000
+INV-0035,2026-02-07,Andi Pratama,Bandung,ATK-002,Pulpen Gel (12 pcs),6,36000,216000
+INV-0036,2026-03-10,Rina Wulandari,Jakarta,RMT-004,Kotak Makan,8,39000,312000
+INV-0037,2026-04-25,Hendra Gunawan,Yogyakarta,ATK-004,Stapler,7,27000,189000
+INV-0038,2026-03-24,Doni Saputra,Bandung,RMT-004,Kotak Makan,1,39000,39000
+INV-0039,2026-05-02,Rizky Hidayat,Yogyakarta,RMT-002,Lampu LED 12W,3,28000,84000
+INV-0041,2026-02-06,Putri Amelia,Bandung,ATK-002,Pulpen Gel (12 pcs),7,36000,252000
+INV-0042,2026-01-21,Hendra Gunawan,Surabaya,RMT-004,Kotak Makan,8,39000,312000
+INV-0043,2026-01-10,Rina Wulandari,Jakarta,ATK-005,Map Plastik (10 pcs),7,22000,154000
+INV-0044,2026-06-12,Nur Aisyah,Jakarta,RMT-002,Lampu LED 12W,1,28000,28000
+INV-0045,2026-03-25,Lina Marlina,Jakarta,RMT-003,Stop Kontak 4 Lubang,3,52000,156000
+INV-0046,2026-05-16,Nur Aisyah,Semarang,ATK-002,Pulpen Gel (12 pcs),7,36000,252000
+INV-0047,2026-06-24,Maya Puspita,Yogyakarta,ELK-004,Flashdisk 32GB,5,70000,350000
+INV-0048,2026-03-07,Rina Wulandari,Jakarta,RMT-001,Botol Minum 1L,3,48000,144000
+INV-0049,2026-04-24,Ayu Kartika,Semarang,ATK-001,Kertas A4 80gsm,8,55000,440000
+INV-0050,2026-02-20,Maya Puspita,Yogyakarta,ATK-002,Pulpen Gel (12 pcs),6,36000,216000
+INV-0051,2026-03-17,Doni Saputra,Surabaya,RMT-002,Lampu LED 12W,1,28000,28000
+INV-0052,2026-05-08,Lina Marlina,Surabaya,RMT-004,Kotak Makan,4,39000,156000
+INV-0053,2026-03-06,Siti Rahmawati,Bandung,RMT-001,Botol Minum 1L,1,48000,48000
+INV-0054,2026-04-04,Rina Wulandari,Bandung,RMT-002,Lampu LED 12W,3,28000,84000
+INV-0055,2026-02-03,Eko Prasetyo,Semarang,RMT-003,Stop Kontak 4 Lubang,3,52000,156000
+INV-0056,2026-05-04,Dewi Lestari,Surabaya,RMT-003,Stop Kontak 4 Lubang,3,52000,156000
+INV-0057,2026-06-23,Andi Pratama,Yogyakarta,RMT-002,Lampu LED 12W,5,28000,140000
+INV-0058,2026-02-01,Doni Saputra,Surabaya,ATK-003,Buku Catatan A5,2,18000,36000
+INV-0059,2026-03-01,Maya Puspita,Jakarta,ATK-003,Buku Catatan A5,8,18000,144000
+INV-0060,2026-03-19,Rizky Hidayat,Yogyakarta,RMT-001,Botol Minum 1L,5,48000,240000
+INV-0061,2026-01-30,Doni Saputra,Tidak Diketahui,ELK-002,Keyboard USB,7,115000,805000
+INV-0062,2026-02-09,Putri Amelia,Tidak Diketahui,RMT-005,Gantungan Baju (6 pcs),5,21000,105000
+INV-0063,2026-06-26,Bayu Firmansyah,Bandung,ATK-001,Kertas A4 80gsm,2,55000,110000
+INV-0064,2026-04-05,Doni Saputra,Surabaya,ATK-004,Stapler,2,27000,54000
+INV-0065,2026-01-24,Siti Rahmawati,Tidak Diketahui,RMT-001,Botol Minum 1L,3,48000,144000
+INV-0066,2026-02-22,Agus Setiawan,Semarang,ELK-002,Keyboard USB,3,115000,345000
+INV-0067,2026-01-01,Fitri Handayani,Bandung,ELK-005,Webcam HD,2,235000,470000
+INV-0068,2026-01-07,Maya Puspita,Jakarta,ELK-003,Headset Gaming,1,210000,210000
+INV-0069,2026-03-09,Eko Prasetyo,Bandung,ELK-001,Mouse Wireless,8,85000,680000
+INV-0070,2026-04-03,Bayu Firmansyah,Semarang,ATK-004,Stapler,1,27000,27000
+INV-0071,2026-06-18,Budi Santoso,Tidak Diketahui,ATK-004,Stapler,7,27000,189000
+INV-0072,2026-06-25,Andi Pratama,Yogyakarta,ELK-002,Keyboard USB,3,115000,345000
+INV-0073,2026-02-02,Doni Saputra,Semarang,ELK-005,Webcam HD,5,235000,1175000
+INV-0074,2026-05-10,Dewi Lestari,Yogyakarta,ATK-005,Map Plastik (10 pcs),4,22000,88000
+INV-0075,2026-04-26,Hendra Gunawan,Bandung,RMT-005,Gantungan Baju (6 pcs),7,21000,147000
+INV-0076,2026-01-25,Fajar Nugroho,Yogyakarta,ATK-001,Kertas A4 80gsm,8,55000,440000
+INV-0077,2026-01-24,Ayu Kartika,Jakarta,RMT-004,Kotak Makan,3,39000,117000
+INV-0078,2026-01-16,Dewi Lestari,Semarang,ATK-005,Map Plastik (10 pcs),7,22000,154000
+INV-0079,2026-01-14,Lina Marlina,Semarang,ELK-005,Webcam HD,4,235000,940000
+INV-0080,2026-06-18,Lina Marlina,Bandung,ATK-003,Buku Catatan A5,2,18000,36000
+INV-0081,2026-05-27,Fajar Nugroho,Yogyakarta,ELK-004,Flashdisk 32GB,5,70000,350000
+INV-0082,2026-03-21,Budi Santoso,Surabaya,RMT-005,Gantungan Baju (6 pcs),7,21000,147000
+INV-0083,2026-02-06,Eko Prasetyo,Jakarta,RMT-002,Lampu LED 12W,7,28000,196000
+INV-0084,2026-03-29,Hendra Gunawan,Tidak Diketahui,ELK-003,Headset Gaming,2,210000,420000
+INV-0085,2026-02-09,Andi Pratama,Semarang,ELK-003,Headset Gaming,7,210000,1470000
+INV-0086,2026-06-05,Agus Setiawan,Tidak Diketahui,ATK-003,Buku Catatan A5,6,18000,108000
+INV-0087,2026-01-29,Eko Prasetyo,Semarang,ELK-005,Webcam HD,1,235000,235000
+INV-0088,2026-04-12,Agus Setiawan,Jakarta,ATK-005,Map Plastik (10 pcs),3,22000,66000
+INV-0089,2026-03-16,Putri Amelia,Jakarta,ATK-001,Kertas A4 80gsm,3,55000,165000
+INV-0090,2026-04-08,Andi Pratama,Tidak Diketahui,ATK-004,Stapler,7,27000,189000
+INV-0091,2026-04-28,Ayu Kartika,Jakarta,RMT-005,Gantungan Baju (6 pcs),7,21000,147000
+INV-0092,2026-01-30,Nur Aisyah,Jakarta,ATK-002,Pulpen Gel (12 pcs),6,36000,216000
+INV-0093,2026-04-22,Ayu Kartika,Jakarta,RMT-004,Kotak Makan,2,39000,78000
+INV-0094,2026-03-21,Hendra Gunawan,Surabaya,RMT-002,Lampu LED 12W,2,28000,56000
+INV-0095,2026-05-11,Rizky Hidayat,Surabaya,ELK-004,Flashdisk 32GB,3,70000,210000
+INV-0096,2026-02-20,Andi Pratama,Semarang,ELK-003,Headset Gaming,8,210000,1680000
+INV-0097,2026-05-25,Hendra Gunawan,Semarang,RMT-003,Stop Kontak 4 Lubang,3,52000,156000
+INV-0098,2026-01-18,Fajar Nugroho,Yogyakarta,ATK-003,Buku Catatan A5,6,18000,108000
+INV-0099,2026-01-19,Siti Rahmawati,Yogyakarta,ELK-005,Webcam HD,5,235000,1175000
+INV-0100,2026-06-15,Bayu Firmansyah,Jakarta,RMT-004,Kotak Makan,1,39000,39000
+INV-0101,2026-05-27,Putri Amelia,Bandung,RMT-001,Botol Minum 1L,1,48000,48000
+INV-0102,2026-01-27,Eko Prasetyo,Surabaya,RMT-003,Stop Kontak 4 Lubang,1,52000,52000
+INV-0103,2026-04-23,Lina Marlina,Semarang,ATK-003,Buku Catatan A5,7,18000,126000
+INV-0104,2026-03-28,Hendra Gunawan,Semarang,RMT-001,Botol Minum 1L,2,48000,96000
+INV-0105,2026-06-23,Rizky Hidayat,Surabaya,ATK-002,Pulpen Gel (12 pcs),3,36000,108000
+INV-0106,2026-03-21,Andi Pratama,Yogyakarta,RMT-001,Botol Minum 1L,7,48000,336000
+INV-0107,2026-03-26,Ayu Kartika,Bandung,RMT-004,Kotak Makan,1,39000,39000
+INV-0108,2026-03-21,Putri Amelia,Bandung,ELK-003,Headset Gaming,3,210000,630000
+INV-0109,2026-01-20,Hendra Gunawan,Jakarta,ELK-005,Webcam HD,7,235000,1645000
+INV-0110,2026-02-11,Bayu Firmansyah,Semarang,ELK-003,Headset Gaming,6,210000,1260000
+INV-0111,2026-03-02,Bayu Firmansyah,Semarang,ATK-003,Buku Catatan A5,4,18000,72000
+INV-0112,2026-05-01,Bayu Firmansyah,Bandung,RMT-005,Gantungan Baju (6 pcs),7,21000,147000
+INV-0113,2026-05-16,Rizky Hidayat,Bandung,ATK-002,Pulpen Gel (12 pcs),8,36000,288000
+INV-0114,2026-05-22,Rina Wulandari,Jakarta,RMT-005,Gantungan Baju (6 pcs),5,21000,105000
+INV-0115,2026-05-12,Maya Puspita,Yogyakarta,ELK-003,Headset Gaming,1,210000,210000
+INV-0116,2026-01-14,Maya Puspita,Semarang,ATK-002,Pulpen Gel (12 pcs),6,36000,216000
+INV-0117,2026-01-08,Rizky Hidayat,Jakarta,ATK-001,Kertas A4 80gsm,5,55000,275000
+INV-0118,2026-06-28,Bayu Firmansyah,Bandung,RMT-004,Kotak Makan,2,39000,78000
+INV-0119,2026-03-07,Dewi Lestari,Bandung,ELK-004,Flashdisk 32GB,5,70000,350000
+INV-0120,2026-01-13,Andi Pratama,Yogyakarta,ELK-004,Flashdisk 32GB,1,70000,70000
+INV-0121,2026-05-12,Rina Wulandari,Bandung,ATK-005,Map Plastik (10 pcs),6,22000,132000
+INV-0122,2026-05-27,Eko Prasetyo,Bandung,ATK-002,Pulpen Gel (12 pcs),1,36000,36000
+INV-0123,2026-05-01,Fajar Nugroho,Yogyakarta,ELK-001,Mouse Wireless,6,85000,510000
+INV-0124,2026-03-30,Rizky Hidayat,Jakarta,ELK-004,Flashdisk 32GB,6,70000,420000
+INV-0125,2026-02-14,Nur Aisyah,Yogyakarta,RMT-004,Kotak Makan,8,39000,312000
+INV-0126,2026-03-17,Siti Rahmawati,Jakarta,ELK-004,Flashdisk 32GB,7,70000,490000
+INV-0127,2026-05-02,Rina Wulandari,Jakarta,ELK-005,Webcam HD,6,235000,1410000
+INV-0128,2026-02-01,Doni Saputra,Surabaya,RMT-003,Stop Kontak 4 Lubang,7,52000,364000
+INV-0129,2026-02-17,Eko Prasetyo,Yogyakarta,ATK-003,Buku Catatan A5,7,18000,126000
+INV-0130,2026-04-21,Hendra Gunawan,Bandung,ATK-005,Map Plastik (10 pcs),6,22000,132000
+INV-0131,2026-03-17,Nur Aisyah,Yogyakarta,ELK-005,Webcam HD,6,235000,1410000
+INV-0132,2026-01-11,Fajar Nugroho,Surabaya,RMT-002,Lampu LED 12W,2,28000,56000
+INV-0133,2026-06-13,Budi Santoso,Tidak Diketahui,ATK-002,Pulpen Gel (12 pcs),8,36000,288000
+INV-0134,2026-02-02,Lina Marlina,Bandung,ELK-002,Keyboard USB,3,115000,345000
+INV-0136,2026-03-22,Dewi Lestari,Surabaya,RMT-001,Botol Minum 1L,3,48000,144000
+INV-0137,2026-05-13,Fajar Nugroho,Semarang,ATK-002,Pulpen Gel (12 pcs),8,36000,288000
+INV-0138,2026-06-06,Dewi Lestari,Tidak Diketahui,ELK-005,Webcam HD,8,235000,1880000
+INV-0139,2026-04-24,Andi Pratama,Surabaya,ELK-002,Keyboard USB,5,115000,575000
+INV-0141,2026-03-02,Lina Marlina,Yogyakarta,RMT-003,Stop Kontak 4 Lubang,6,52000,312000
+INV-0142,2026-05-22,Andi Pratama,Semarang,ELK-003,Headset Gaming,8,210000,1680000
+INV-0143,2026-04-16,Rizky Hidayat,Yogyakarta,RMT-003,Stop Kontak 4 Lubang,2,52000,104000
+INV-0144,2026-04-30,Rizky Hidayat,Semarang,RMT-001,Botol Minum 1L,3,48000,144000
+INV-0145,2026-04-21,Eko Prasetyo,Jakarta,ATK-004,Stapler,3,27000,81000
+INV-0146,2026-03-24,Eko Prasetyo,Bandung,RMT-005,Gantungan Baju (6 pcs),5,21000,105000
+INV-0147,2026-06-12,Rina Wulandari,Surabaya,ATK-004,Stapler,2,27000,54000
+INV-0148,2026-06-14,Nur Aisyah,Semarang,ELK-003,Headset Gaming,6,210000,1260000
+INV-0149,2026-01-11,Siti Rahmawati,Jakarta,RMT-004,Kotak Makan,5,39000,195000
+INV-0150,2026-02-23,Budi Santoso,Semarang,RMT-003,Stop Kontak 4 Lubang,5,52000,260000
+INV-0151,2026-03-19,Rina Wulandari,Bandung,ATK-003,Buku Catatan A5,1,18000,18000
+INV-0152,2026-04-23,Agus Setiawan,Yogyakarta,ATK-002,Pulpen Gel (12 pcs),3,36000,108000
+INV-0153,2026-03-23,Rizky Hidayat,Surabaya,RMT-002,Lampu LED 12W,2,28000,56000
+INV-0154,2026-03-03,Bayu Firmansyah,Jakarta,ATK-003,Buku Catatan A5,2,18000,36000
+INV-0155,2026-03-16,Maya Puspita,Semarang,ATK-002,Pulpen Gel (12 pcs),6,36000,216000
+INV-0156,2026-02-10,Putri Amelia,Semarang,ATK-003,Buku Catatan A5,1,18000,18000
+INV-0157,2026-04-11,Agus Setiawan,Yogyakarta,ATK-004,Stapler,1,27000,27000
+INV-0158,2026-03-14,Rina Wulandari,Semarang,ATK-003,Buku Catatan A5,2,18000,36000
+INV-0159,2026-02-04,Doni Saputra,Tidak Diketahui,RMT-005,Gantungan Baju (6 pcs),7,21000,147000
+INV-0160,2026-05-26,Fitri Handayani,Bandung,ATK-004,Stapler,7,27000,189000
+INV-0161,2026-04-26,Dewi Lestari,Semarang,RMT-003,Stop Kontak 4 Lubang,7,52000,364000
+INV-0162,2026-03-28,Agus Setiawan,Surabaya,ATK-004,Stapler,7,27000,189000
+INV-0163,2026-01-11,Hendra Gunawan,Jakarta,ELK-001,Mouse Wireless,8,85000,680000
+INV-0164,2026-06-05,Hendra Gunawan,Semarang,RMT-005,Gantungan Baju (6 pcs),3,21000,63000
+INV-0165,2026-06-07,Eko Prasetyo,Surabaya,RMT-002,Lampu LED 12W,8,28000,224000
+INV-0166,2026-05-25,Lina Marlina,Yogyakarta,ELK-005,Webcam HD,2,235000,470000
+INV-0167,2026-05-30,Fajar Nugroho,Jakarta,ELK-005,Webcam HD,4,235000,940000
+INV-0168,2026-01-14,Eko Prasetyo,Yogyakarta,ATK-005,Map Plastik (10 pcs),7,22000,154000
+INV-0169,2026-06-24,Agus Setiawan,Jakarta,ELK-004,Flashdisk 32GB,6,70000,420000
+INV-0170,2026-02-08,Eko Prasetyo,Bandung,ATK-002,Pulpen Gel (12 pcs),1,36000,36000
+INV-0171,2026-02-05,Putri Amelia,Bandung,ATK-004,Stapler,6,27000,162000
+INV-0173,2026-05-04,Fitri Handayani,Bandung,ELK-004,Flashdisk 32GB,5,70000,350000
+INV-0174,2026-06-30,Putri Amelia,Yogyakarta,ELK-004,Flashdisk 32GB,5,70000,350000
+INV-0175,2026-02-01,Doni Saputra,Semarang,ATK-005,Map Plastik (10 pcs),5,22000,110000
+INV-0176,2026-03-15,Bayu Firmansyah,Jakarta,RMT-002,Lampu LED 12W,8,28000,224000
+INV-0177,2026-02-21,Fitri Handayani,Semarang,RMT-004,Kotak Makan,3,39000,117000
+INV-0178,2026-06-07,Maya Puspita,Tidak Diketahui,RMT-002,Lampu LED 12W,4,28000,112000
+INV-0179,2026-03-01,Hendra Gunawan,Jakarta,ELK-001,Mouse Wireless,2,85000,170000
+INV-0180,2026-02-05,Ayu Kartika,Semarang,ELK-001,Mouse Wireless,8,85000,680000
+INV-0181,2026-02-21,Rina Wulandari,Surabaya,RMT-003,Stop Kontak 4 Lubang,2,52000,104000
+INV-0182,2026-05-27,Nur Aisyah,Semarang,ELK-004,Flashdisk 32GB,1,70000,70000
+INV-0183,2026-05-07,Budi Santoso,Surabaya,ELK-003,Headset Gaming,2,210000,420000
+INV-0184,2026-03-14,Rizky Hidayat,Semarang,ATK-003,Buku Catatan A5,5,18000,90000
+INV-0185,2026-01-29,Fajar Nugroho,Bandung,ATK-001,Kertas A4 80gsm,1,55000,55000
+INV-0186,2026-03-28,Nur Aisyah,Surabaya,RMT-003,Stop Kontak 4 Lubang,7,52000,364000
+INV-0187,2026-05-12,Dewi Lestari,Jakarta,ATK-001,Kertas A4 80gsm,8,55000,440000
+INV-0188,2026-03-05,Maya Puspita,Surabaya,ELK-001,Mouse Wireless,6,85000,510000
+INV-0189,2026-05-30,Fajar Nugroho,Semarang,RMT-002,Lampu LED 12W,4,28000,112000
+INV-0190,2026-06-20,Nur Aisyah,Yogyakarta,ELK-002,Keyboard USB,5,115000,575000
+INV-0191,2026-01-31,Maya Puspita,Tidak Diketahui,RMT-001,Botol Minum 1L,8,48000,384000
+INV-0192,2026-04-27,Ayu Kartika,Semarang,RMT-002,Lampu LED 12W,8,28000,224000
+INV-0193,2026-06-20,Andi Pratama,Bandung,RMT-004,Kotak Makan,6,39000,234000
+INV-0194,2026-05-25,Fitri Handayani,Jakarta,ELK-002,Keyboard USB,6,115000,690000
+INV-0195,2026-04-24,Andi Pratama,Bandung,ELK-002,Keyboard USB,1,115000,115000
+INV-0196,2026-02-03,Siti Rahmawati,Yogyakarta,ATK-004,Stapler,5,27000,135000
+INV-0197,2026-01-06,Agus Setiawan,Surabaya,ATK-002,Pulpen Gel (12 pcs),1,36000,36000
+INV-0198,2026-03-30,Andi Pratama,Jakarta,RMT-002,Lampu LED 12W,5,28000,140000
+INV-0199,2026-02-16,Lina Marlina,Bandung,RMT-003,Stop Kontak 4 Lubang,7,52000,364000
+INV-0200,2026-01-21,Lina Marlina,Semarang,RMT-001,Botol Minum 1L,7,48000,336000
+INV-0201,2026-02-02,Budi Santoso,Bandung,RMT-002,Lampu LED 12W,7,28000,196000
+INV-0202,2026-04-08,Bayu Firmansyah,Bandung,RMT-004,Kotak Makan,5,39000,195000
+INV-0203,2026-01-29,Maya Puspita,Yogyakarta,ELK-001,Mouse Wireless,2,85000,170000
+INV-0204,2026-01-09,Maya Puspita,Semarang,ATK-003,Buku Catatan A5,7,18000,126000
+INV-0205,2026-03-01,Rizky Hidayat,Bandung,ATK-004,Stapler,4,27000,108000
+INV-0206,2026-05-28,Maya Puspita,Semarang,ATK-001,Kertas A4 80gsm,4,55000,220000
+INV-0207,2026-03-18,Ayu Kartika,Jakarta,ELK-005,Webcam HD,1,235000,235000
+INV-0208,2026-06-14,Ayu Kartika,Yogyakarta,RMT-001,Botol Minum 1L,5,48000,240000
+INV-0209,2026-02-17,Maya Puspita,Semarang,RMT-003,Stop Kontak 4 Lubang,3,52000,156000
+INV-0210,2026-01-15,Fitri Handayani,Yogyakarta,ATK-004,Stapler,7,27000,189000
+INV-0211,2026-03-07,Bayu Firmansyah,Surabaya,ELK-004,Flashdisk 32GB,4,70000,280000
+INV-0212,2026-03-10,Andi Pratama,Semarang,ATK-002,Pulpen Gel (12 pcs),4,36000,144000
+INV-0213,2026-02-23,Budi Santoso,Surabaya,RMT-004,Kotak Makan,2,39000,78000
+INV-0214,2026-05-03,Doni Saputra,Bandung,RMT-005,Gantungan Baju (6 pcs),5,21000,105000
+INV-0215,2026-04-30,Fajar Nugroho,Surabaya,ATK-004,Stapler,8,27000,216000
+INV-0216,2026-01-26,Agus Setiawan,Yogyakarta,RMT-003,Stop Kontak 4 Lubang,7,52000,364000
+INV-0217,2026-05-25,Budi Santoso,Bandung,RMT-004,Kotak Makan,5,39000,195000
+INV-0218,2026-02-20,Maya Puspita,Bandung,ATK-001,Kertas A4 80gsm,5,55000,275000
+INV-0219,2026-06-14,Nur Aisyah,Yogyakarta,RMT-002,Lampu LED 12W,3,28000,84000
+INV-0221,2026-04-16,Rizky Hidayat,Bandung,ELK-003,Headset Gaming,8,210000,1680000
+INV-0222,2026-01-16,Putri Amelia,Semarang,ATK-005,Map Plastik (10 pcs),7,22000,154000
+INV-0223,2026-01-05,Budi Santoso,Surabaya,ATK-004,Stapler,7,27000,189000
+INV-0224,2026-01-28,Maya Puspita,Jakarta,RMT-005,Gantungan Baju (6 pcs),5,21000,105000
+INV-0225,2026-03-10,Lina Marlina,Yogyakarta,RMT-003,Stop Kontak 4 Lubang,4,52000,208000
+INV-0226,2026-02-27,Andi Pratama,Jakarta,ELK-005,Webcam HD,7,235000,1645000
+INV-0227,2026-05-02,Andi Pratama,Jakarta,ELK-001,Mouse Wireless,6,85000,510000
+INV-0228,2026-01-25,Maya Puspita,Semarang,RMT-005,Gantungan Baju (6 pcs),8,21000,168000
+INV-0229,2026-01-12,Fitri Handayani,Jakarta,RMT-005,Gantungan Baju (6 pcs),3,21000,63000
+INV-0230,2026-01-05,Doni Saputra,Semarang,ELK-004,Flashdisk 32GB,3,70000,210000
+INV-0231,2026-03-03,Doni Saputra,Yogyakarta,ATK-005,Map Plastik (10 pcs),2,22000,44000
+INV-0232,2026-03-30,Maya Puspita,Jakarta,ELK-001,Mouse Wireless,7,85000,595000
+INV-0233,2026-01-08,Putri Amelia,Surabaya,RMT-001,Botol Minum 1L,7,48000,336000
+INV-0234,2026-02-17,Andi Pratama,Semarang,RMT-001,Botol Minum 1L,4,48000,192000
+INV-0235,2026-01-19,Doni Saputra,Surabaya,ELK-002,Keyboard USB,3,115000,345000
+INV-0236,2026-04-10,Andi Pratama,Surabaya,ATK-001,Kertas A4 80gsm,8,55000,440000
+INV-0237,2026-03-11,Nur Aisyah,Bandung,ELK-002,Keyboard USB,7,115000,805000
+INV-0238,2026-01-07,Hendra Gunawan,Surabaya,ELK-002,Keyboard USB,5,115000,575000
+INV-0239,2026-04-10,Eko Prasetyo,Jakarta,RMT-003,Stop Kontak 4 Lubang,3,52000,156000
+INV-0240,2026-03-10,Rizky Hidayat,Surabaya,ELK-005,Webcam HD,7,235000,1645000
+INV-0241,2026-04-18,Lina Marlina,Yogyakarta,ELK-005,Webcam HD,8,235000,1880000
+INV-0242,2026-06-07,Rizky Hidayat,Yogyakarta,ELK-004,Flashdisk 32GB,7,70000,490000
+INV-0243,2026-06-08,Hendra Gunawan,Surabaya,ATK-002,Pulpen Gel (12 pcs),3,36000,108000
+INV-0244,2026-03-24,Hendra Gunawan,Bandung,ATK-005,Map Plastik (10 pcs),6,22000,132000
+INV-0245,2026-06-27,Hendra Gunawan,Yogyakarta,RMT-001,Botol Minum 1L,7,48000,336000
+INV-0246,2026-01-30,Fitri Handayani,Semarang,RMT-005,Gantungan Baju (6 pcs),1,21000,21000
+INV-0247,2026-04-29,Rina Wulandari,Bandung,RMT-002,Lampu LED 12W,7,28000,196000
+INV-0248,2026-05-08,Fajar Nugroho,Surabaya,ELK-003,Headset Gaming,7,210000,1470000
+INV-0249,2026-01-19,Doni Saputra,Semarang,ATK-003,Buku Catatan A5,7,18000,126000
+INV-0250,2026-01-10,Dewi Lestari,Surabaya,RMT-003,Stop Kontak 4 Lubang,6,52000,312000
+INV-0251,2026-06-15,Hendra Gunawan,Jakarta,ATK-005,Map Plastik (10 pcs),1,22000,22000
+INV-0252,2026-03-08,Bayu Firmansyah,Semarang,ELK-004,Flashdisk 32GB,8,70000,560000
+INV-0253,2026-05-31,Lina Marlina,Semarang,RMT-002,Lampu LED 12W,2,28000,56000
+INV-0254,2026-04-17,Rizky Hidayat,Jakarta,RMT-005,Gantungan Baju (6 pcs),6,21000,126000
+INV-0255,2026-02-22,Putri Amelia,Tidak Diketahui,ATK-004,Stapler,8,27000,216000
+INV-0256,2026-01-18,Budi Santoso,Jakarta,ELK-005,Webcam HD,3,235000,705000
+INV-0257,2026-03-04,Hendra Gunawan,Bandung,ATK-004,Stapler,8,27000,216000
+INV-0258,2026-04-14,Ayu Kartika,Bandung,RMT-001,Botol Minum 1L,4,48000,192000
+INV-0259,2026-06-01,Agus Setiawan,Yogyakarta,ATK-002,Pulpen Gel (12 pcs),2,36000,72000
+INV-0260,2026-01-27,Lina Marlina,Semarang,RMT-003,Stop Kontak 4 Lubang,8,52000,416000
+INV-0261,2026-03-09,Doni Saputra,Yogyakarta,RMT-001,Botol Minum 1L,2,48000,96000
+INV-0262,2026-04-01,Rina Wulandari,Yogyakarta,RMT-004,Kotak Makan,2,39000,78000
+INV-0263,2026-02-04,Rina Wulandari,Jakarta,ATK-001,Kertas A4 80gsm,6,55000,330000
+INV-0264,2026-02-06,Rizky Hidayat,Yogyakarta,ATK-004,Stapler,7,27000,189000
+INV-0265,2026-05-05,Fitri Handayani,Tidak Diketahui,RMT-001,Botol Minum 1L,5,48000,240000
+INV-0266,2026-02-17,Lina Marlina,Yogyakarta,ATK-001,Kertas A4 80gsm,3,55000,165000
+INV-0267,2026-04-09,Ayu Kartika,Semarang,ATK-004,Stapler,7,27000,189000
+INV-0268,2026-04-24,Budi Santoso,Tidak Diketahui,ATK-003,Buku Catatan A5,1,18000,18000
+INV-0270,2026-05-11,Fajar Nugroho,Semarang,ELK-002,Keyboard USB,1,115000,115000
+INV-0271,2026-04-23,Dewi Lestari,Bandung,ATK-004,Stapler,5,27000,135000
+INV-0272,2026-04-26,Bayu Firmansyah,Surabaya,ELK-005,Webcam HD,4,235000,940000
+INV-0273,2026-05-31,Nur Aisyah,Surabaya,RMT-002,Lampu LED 12W,4,28000,112000
+INV-0274,2026-01-16,Fitri Handayani,Surabaya,ATK-005,Map Plastik (10 pcs),5,22000,110000
+INV-0275,2026-05-27,Rizky Hidayat,Semarang,ELK-005,Webcam HD,5,235000,1175000
+INV-0276,2026-02-02,Rizky Hidayat,Bandung,RMT-002,Lampu LED 12W,4,28000,112000
+INV-0277,2026-04-11,Ayu Kartika,Bandung,ATK-003,Buku Catatan A5,2,18000,36000
+INV-0278,2026-01-24,Lina Marlina,Semarang,ATK-002,Pulpen Gel (12 pcs),6,36000,216000
+INV-0279,2026-01-01,Lina Marlina,Jakarta,RMT-004,Kotak Makan,7,39000,273000
+INV-0280,2026-04-20,Fajar Nugroho,Bandung,RMT-004,Kotak Makan,6,39000,234000
+INV-0281,2026-05-28,Hendra Gunawan,Semarang,ELK-003,Headset Gaming,1,210000,210000
+INV-0282,2026-06-10,Dewi Lestari,Yogyakarta,RMT-003,Stop Kontak 4 Lubang,8,52000,416000
+INV-0283,2026-04-20,Nur Aisyah,Bandung,ELK-004,Flashdisk 32GB,6,70000,420000
+INV-0284,2026-01-22,Doni Saputra,Bandung,ATK-001,Kertas A4 80gsm,4,55000,220000
+INV-0285,2026-06-17,Agus Setiawan,Jakarta,ELK-002,Keyboard USB,3,115000,345000
+INV-0286,2026-02-27,Budi Santoso,Yogyakarta,ATK-004,Stapler,2,27000,54000
+INV-0287,2026-06-27,Maya Puspita,Yogyakarta,ELK-003,Headset Gaming,2,210000,420000
+INV-0288,2026-03-22,Doni Saputra,Surabaya,ATK-001,Kertas A4 80gsm,3,55000,165000
+INV-0289,2026-05-16,Bayu Firmansyah,Jakarta,ATK-005,Map Plastik (10 pcs),3,22000,66000
+INV-0290,2026-06-07,Andi Pratama,Yogyakarta,RMT-001,Botol Minum 1L,2,48000,96000
+INV-0291,2026-04-09,Rizky Hidayat,Yogyakarta,ATK-001,Kertas A4 80gsm,2,55000,110000
+INV-0292,2026-05-22,Budi Santoso,Semarang,ATK-005,Map Plastik (10 pcs),4,22000,88000
+INV-0293,2026-06-05,Rina Wulandari,Bandung,ATK-004,Stapler,4,27000,108000
+INV-0294,2026-04-09,Andi Pratama,Bandung,ELK-002,Keyboard USB,6,115000,690000
+INV-0295,2026-02-03,Lina Marlina,Semarang,ATK-002,Pulpen Gel (12 pcs),3,36000,108000
+INV-0297,2026-04-12,Ayu Kartika,Surabaya,ATK-004,Stapler,2,27000,54000
+INV-0298,2026-05-18,Fajar Nugroho,Semarang,ATK-004,Stapler,2,27000,54000
+INV-0299,2026-02-22,Doni Saputra,Bandung,RMT-003,Stop Kontak 4 Lubang,5,52000,260000
+INV-0300,2026-04-22,Maya Puspita,Bandung,RMT-002,Lampu LED 12W,2,28000,56000
