@@ -1,6 +1,6 @@
 # Portofolio Data Entry
 
-Tiga proyek latihan dengan **data dummy** (nama, transaksi, dan harga fiktif). Dibuat dengan bantuan AI.
+Tiga proyek latihan dengan **data dummy** (nama, transaksi, dan harga fiktif). 
 
 | Proyek | Isi | Keahlian |
 |---|---|---|
